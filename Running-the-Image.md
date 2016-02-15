@@ -45,4 +45,4 @@ Follow the same instructions as the [frowned upon way], but replace `/path/where
 
 
 [here]: https://stackoverflow.com/questions/18496940/how-to-deal-with-persistent-storage-e-g-databases-in-docker
-[frowned upon way]: https://github.com/cavemandaveman/docker-subsonic/wiki/Running-the-Image#the-frowned-upon-way
+[frowned upon way]: https://github.com/cavemandaveman/docker-subsonic-libre/wiki/Running-the-Image#the-frowned-upon-way
