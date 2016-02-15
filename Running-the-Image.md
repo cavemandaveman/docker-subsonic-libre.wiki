@@ -5,6 +5,7 @@ docker run -d --name subsonic-libre \
     -p 8080:8080 \
     cavemandaveman/subsonic-libre:latest
 ```
+You can access the page at `http://<host-ip>:8080`
 
 ---
 
